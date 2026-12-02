@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRADY-MD Dashboard</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:#080b14;color:#fff;
+  font-family:Arial,sans-serif;padding:20px;
+}
+header{
+  display:flex;justify-content:space-between;
+  align-items:center;margin-bottom:30px;
+}
+.logo{font-size:25px;font-weight:bold;color:#a78bfa}
+.status{
+  background:#10291f;color:#4ade80;
+  padding:8px 13px;border-radius:20px;font-size:12px;
+}
+h1{font-size:27px;margin-bottom:8px}
+.sub{color:#9299aa;margin-bottom:25px}
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+  gap:14px;margin-bottom:25px;
+}
+.card{
+  background:#121827;border:1px solid #252d40;
+  border-radius:15px;padding:20px;
+}
+.card small{color:#9299aa}
+.card h2{font-size:23px;margin-top:12px}
+.section{margin:25px 0 13px;font-size:18px}
+button{
+  background:#8b5cf6;color:white;border:0;
+  padding:12px 18px;border-radius:9px;
+  font-weight:bold;margin:5px;cursor:pointer;
+}
+button.secondary{background:#252d40}
+.commands{
+  display:flex;justify-content:space-between;
+  border-bottom:1px solid #252d40;
+  padding:14px 0;color:#d6d9e2;
+}
+code{color:#a78bfa}
+footer{text-align:center;color:#747d90;margin-top:35px;font-size:12px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">👑 GRADY-MD</div>
+  <div class="status">● DASHBOARD</div>
+</header>
+
+<h1>Welcome, Owner</h1>
+<p class="sub">Your WhatsApp bot control centre.</p>
+
+<div class="grid">
+  <div class="card">
+    <small>BOT STATUS</small>
+    <h2>Unknown</h2>
+  </div>
+  <div class="card">
+    <small>BOT NAME</small>
+    <h2>GRADY-MD</h2>
+  </div>
+  <div class="card">
+    <small>OWNER</small>
+    <h2>GRADY</h2>
+  </div>
+  <div class="card">
+    <small>PLATFORM</small>
+    <h2>WhatsApp</h2>
+  </div>
+</div>
+
+<h3 class="section">⚙️ Control Panel</h3>
+<div class="card">
+  <p>Bot controls will be connected to your Termux bot backend.</p>
+  <button disabled>START BOT</button>
+  <button class="secondary" disabled>STOP BOT</button>
+  <p style="color:#9299aa;font-size:12px;margin-top:10px">
+    Controls are not connected yet.
+  </p>
+</div>
+
+<h3 class="section">📊 Bot Information</h3>
+<div class="card">
+  <div class="commands"><span>Bot name</span><b>GRADY-MD</b></div>
+  <div class="commands"><span>Owner</span><b>GRADY</b></div>
+  <div class="commands"><span>Library</span><b>Baileys</b></div>
+  <div class="commands"><span>Version</span><b>1.0.0</b></div>
+</div>
+
+<h3 class="section">📜 Commands</h3>
+<div class="card">
+  <div class="commands"><code>.menu</code><span>Main menu</span></div>
+  <div class="commands"><code>.ping</code><span>Check response</span></div>
+  <div class="commands"><code>.owner</code><span>Owner information</span></div>
+  <div class="commands"><code>.alive</code><span>Bot status</span></div>
+</div>
+
+<footer>© 2026 GRADY-MD • Built by GRADY</footer>
+
+</body>
+</html>
+
